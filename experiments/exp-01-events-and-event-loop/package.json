@@ -1,0 +1,12 @@
+{
+  "name": "exp-01-events-and-event-loop",
+  "version": "1.0.0",
+  "description": "Experiment 1: Custom EventEmitter, DOM-like event handling, and Node.js Event Loop visualization",
+  "scripts": {
+    "part1": "node 01-custom-event-emitter.js",
+    "part2": "node 02-dom-like-event-handling.js",
+    "part3": "node 03-event-loop-visualization.js",
+    "start": "node 01-custom-event-emitter.js && node 02-dom-like-event-handling.js && node 03-event-loop-visualization.js"
+  },
+  "license": "ISC"
+}

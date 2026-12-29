@@ -1,0 +1,13 @@
+{
+  "name": "exp-07-mongodb-studentdb-setup",
+  "version": "1.0.0",
+  "description": "Experiment 7: Connect to MongoDB and create studentDB database with students collection",
+  "main": "setup-studentdb.js",
+  "scripts": {
+    "start": "node setup-studentdb.js"
+  },
+  "dependencies": {
+    "mongodb": "^6.12.0"
+  },
+  "license": "ISC"
+}
